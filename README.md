@@ -1,16 +1,17 @@
-## Hi there 👋
+### Hi, I'm Ali 👋
 
-<!--
-**alboussif/alboussif** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Cybersecurity & Systems Engineer, working at the intersection of secure software development, DevSecOps automation, and applied AI.
 
-Here are some ideas to get you started:
+- 🎓 Bachelor's in Cybersecurity, Systems Engineering & AI
+- 🔐 Security: JWT/RBAC architecture, SIEM (Splunk), IDS/IPS (Snort), secure CI/CD pipelines
+- 💻 Development: Java/Spring Boot, Python, full-stack web apps (Angular/React)
+- 🤖 AI: HCIA-AI certified ; building ML/DL models for intrusion detection
+- 🌐 Networking: CCNA certified ; Cisco infrastructure, network security
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Featured projects:**
+- 🤖 [ai-ids-project](https://github.com/alboussif/ai-ids-project) — ML/DL network intrusion detection (6 models + autoencoder) with SHAP explainability
+- 🛡️ [Ethical-Hacking-Project](https://github.com/alboussif/Ethical-Hacking-Project) — Red/Blue Team simulation with Snort IDS + SOC alert correlation
+- 🔒 [devsecops-projet](https://github.com/alboussif/devsecops-projet) — Automated security Jenkins pipeline (secret scanning, container scanning, Docker deployment)
+- 🏭 [ocp-chantier-devsecops](https://github.com/alboussif/ocp-chantier-devsecops) — Full-stack contractor access management platform built during an OCP Group internship: JWT/RBAC architecture, HashiCorp Vault, Splunk SIEM, and a 6-stage DevSecOps Gitlab CI/CD pipeline
+
+📫 aliboussif505@gmail.com
