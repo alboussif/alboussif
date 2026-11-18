@@ -1,17 +1,55 @@
-### Hi, I'm Ali 👋
+# Hi, I'm Ali 👋
 
-Aspiring Cybersecurity & Systems Engineer, working at the intersection of secure software development, DevSecOps automation, and applied AI.
+### Big Data & IoT Master's Student | Aspiring Data Engineer | Cybersecurity Enthusiast
 
-- 🎓 Bachelor's in Cybersecurity, Systems Engineering & AI
-- 🔐 Security: JWT/RBAC architecture, SIEM (Splunk), IDS/IPS (Snort), secure CI/CD pipelines
-- 💻 Development: Java/Spring Boot, Python, full-stack web apps (Angular/React)
-- 🤖 AI: HCIA-AI certified ; building ML/DL models for intrusion detection
-- 🌐 Networking: CCNA certified ; Cisco infrastructure, network security
+I have a background in Cybersecurity, Systems Engineering & AI, and I'm currently pursuing a Master's degree in **Big Data**.
 
-**Featured projects:**
-- 🤖 [ai-ids-project](https://github.com/alboussif/ai-ids-project) — ML/DL network intrusion detection (6 models + autoencoder) with SHAP explainability
-- 🛡️ [Ethical-Hacking-Project](https://github.com/alboussif/Ethical-Hacking-Project) — Red/Blue Team simulation with Snort IDS + SOC alert correlation
-- 🔒 [devsecops-projet](https://github.com/alboussif/devsecops-projet) — Automated security Jenkins pipeline (secret scanning, container scanning, Docker deployment)
-- 🏭 [ocp-chantier-devsecops](https://github.com/alboussif/ocp-chantier-devsecops) — Full-stack contractor access management platform built during an OCP Group internship: JWT/RBAC architecture, HashiCorp Vault, Splunk SIEM, and a 6-stage DevSecOps Gitlab CI/CD pipeline
+I'm interested in building scalable data systems, developing intelligent applications, and exploring the intersection of data engineering, machine learning, and cybersecurity.
 
-📫 aliboussif505@gmail.com
+### 🎓 Education
+
+- Master's — Big Data & Internet of Things
+- Bachelor's — Cybersecurity, Systems Engineering & AI
+
+### 🛠️ Technical Skills
+
+**Data & AI**
+
+- Python, SQL, Pandas, NumPy
+- Machine Learning & Deep Learning
+- Data Analysis and Data Processing
+
+**Development**
+
+- Java, Spring Boot, Python
+- REST APIs, Angular, JavaScript
+- MySQL, PostgreSQL, MongoDB
+
+**Big Data & Infrastructure**
+
+- Apache Kafka, Docker, Linux
+- Git, Jenkins, CI/CD
+- Cloud & Distributed Systems
+
+**Cybersecurity & Networking**
+
+- Secure Software Development
+- JWT, RBAC, Application Security
+- SIEM (Splunk), IDS/IPS (Snort)
+- CCNA-certified Networking
+
+### 🚀 Featured Projects
+
+- 🤖 [AI-IDS Project](https://github.com/alboussif/ai-ids-project) — ML/DL-based network intrusion detection with multiple models and SHAP explainability.
+- 🛡️ [Ethical Hacking Project](https://github.com/alboussif/Ethical-Hacking-Project) — Red/Blue Team simulation with Snort IDS and SOC alert correlation.
+- 🔒 [DevSecOps Project](https://github.com/alboussif/devsecops-projet) — Automated security pipeline with secret scanning, container scanning, and Docker deployment.
+- 🏭 [OCP Chantier DevSecOps](https://github.com/alboussif/ocp-chantier-devsecops) — Full-stack contractor access management platform developed during an OCP Group internship, featuring JWT/RBAC, Vault, Splunk, and GitLab CI/CD.
+
+### 📜 Certifications
+
+- Cisco CCNA
+- Huawei HCIA-AI
+
+### 📫 Let's Connect
+
+- Email: [aliboussif505@gmail.com](mailto\:aliboussif505@gmail.com)
